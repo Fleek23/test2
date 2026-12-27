@@ -1,0 +1,8 @@
+{
+  "name": "Test2",
+  "description": "Test2 CloudStream plugins",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/Fleek23/test2/main/plugins.json"
+  ]
+}

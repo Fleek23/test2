@@ -1,0 +1,163 @@
+[
+  {
+    "url": "https://raw.githubusercontent.com/Fleek23/test2/main/fleekaccountmanager.cs3",
+    "status": 1,
+    "version": 4,
+    "apiVersion": 1,
+    "name": "Fleek Account Manager",
+    "internalName": "fleekaccountmanager",
+    "authors": [
+      "Fleek"
+    ],
+    "description": "Fleek Account Manager v4 - Single sign-in (default Cloudflare Hub built in) with Keystore tokens, 2FA TOTP & Owner+Tester plugin sync",
+    "repositoryUrl": "https://raw.githubusercontent.com/Fleek23/test2/main/repo.json",
+    "tvTypes": [
+      "Live"
+    ],
+    "language": "en",
+    "fileSize": 106335,
+    "fileHash": "sha256-30a5ad707835ab7b59184d075219ab5984c06687889ad982acdef0c209e52e86"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Fleek23/test2/main/hubjiotv.cs3",
+    "status": 1,
+    "version": 2,
+    "apiVersion": 1,
+    "name": "JioTV (Hub)",
+    "internalName": "hubjiotv",
+    "authors": [
+      "Fleek"
+    ],
+    "description": "JioTV Live TV v2 (direct channel list/EPG, Hub-managed playback via Fleek Account Manager)",
+    "repositoryUrl": "https://raw.githubusercontent.com/Fleek23/test2/main/repo.json",
+    "tvTypes": [
+      "Live"
+    ],
+    "language": "hi",
+    "fileSize": 96906,
+    "fileHash": "sha256-17fecc9b53264ab3f872ba49928bec72694d9021ad259e9ec2208f0ed70b8fe1"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Fleek23/test2/main/hubjiotvplus.cs3",
+    "status": 1,
+    "version": 2,
+    "apiVersion": 1,
+    "name": "JioTV+ (Hub)",
+    "internalName": "hubjiotvplus",
+    "authors": [
+      "Fleek"
+    ],
+    "description": "JioTV+ Live TV v2 (direct channel list/EPG, Hub-managed playback via Fleek Account Manager)",
+    "repositoryUrl": "https://raw.githubusercontent.com/Fleek23/test2/main/repo.json",
+    "tvTypes": [
+      "Live"
+    ],
+    "language": "hi",
+    "fileSize": 141308,
+    "fileHash": "sha256-a30217bef6b0b10bbec175adbca5416db6f99f96e728bda49e5c540cd76b9102"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Fleek23/test2/main/hubvzy.cs3",
+    "status": 1,
+    "version": 2,
+    "apiVersion": 1,
+    "name": "Vzy (Hub)",
+    "internalName": "hubvzy",
+    "authors": [
+      "Fleek"
+    ],
+    "description": "Vzy Live TV and OTT v2 (brokered vzy-sso + guest fallback fix via Fleek Account Manager)",
+    "repositoryUrl": "https://raw.githubusercontent.com/Fleek23/test2/main/repo.json",
+    "tvTypes": [
+      "Live",
+      "Movie",
+      "TvSeries"
+    ],
+    "language": "hi",
+    "fileSize": 140875,
+    "fileHash": "sha256-e1eb57399e0338b80e642d67341868fe2a67854c7ccda3ff8ec2674f9415e848"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Fleek23/test2/main/hubairtel.cs3",
+    "status": 1,
+    "version": 2,
+    "apiVersion": 1,
+    "name": "Airtel Xstream (Hub)",
+    "internalName": "hubairtel",
+    "authors": [
+      "Fleek"
+    ],
+    "description": "Airtel Xstream Play v2 (direct search/details, Hub-managed playback via Fleek Account Manager)",
+    "repositoryUrl": "https://raw.githubusercontent.com/Fleek23/test2/main/repo.json",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Live"
+    ],
+    "language": "hi",
+    "fileSize": 118144,
+    "fileHash": "sha256-19e7b65b1d19f0a04c55cc80ad405f6b5df52c42f61c1b7f4dd319959282b80c"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Fleek23/test2/main/hubhotstar.cs3",
+    "status": 1,
+    "version": 1,
+    "apiVersion": 1,
+    "name": "JioHotstar (Hub)",
+    "internalName": "hubhotstar",
+    "authors": [
+      "Fleek"
+    ],
+    "description": "JioHotstar (Hub-managed via Fleek Account Manager; no individual login)",
+    "repositoryUrl": "https://raw.githubusercontent.com/Fleek23/test2/main/repo.json",
+    "tvTypes": [
+      "Live",
+      "Movie",
+      "TvSeries"
+    ],
+    "language": "hi",
+    "fileSize": 136253,
+    "fileHash": "sha256-9203828e64106c5fc6f7a5effa25d71841a7ef28e846e0080bb1085a08d84dab"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Fleek23/test2/main/hubprime.cs3",
+    "status": 1,
+    "version": 3,
+    "apiVersion": 1,
+    "name": "Prime Video (Hub)",
+    "internalName": "hubprime",
+    "authors": [
+      "Fleek"
+    ],
+    "description": "Prime Video v2 (brokered Widevine license + Hub-managed via Fleek Account Manager)",
+    "repositoryUrl": "https://raw.githubusercontent.com/Fleek23/test2/main/repo.json",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Live"
+    ],
+    "language": "en",
+    "fileSize": 150001,
+    "fileHash": "sha256-7b08b350245c480d0343890813afaae47c63913e5263feb7360b795d9a60f521"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Fleek23/test2/main/hubnetflix.cs3",
+    "status": 1,
+    "version": 2,
+    "apiVersion": 1,
+    "name": "Netflix (Hub)",
+    "internalName": "hubnetflix",
+    "authors": [
+      "Fleek"
+    ],
+    "description": "Netflix (Hub-managed via Fleek Account Manager; no individual login)",
+    "repositoryUrl": "https://raw.githubusercontent.com/Fleek23/test2/main/repo.json",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "language": "en",
+    "fileSize": 169030,
+    "fileHash": "sha256-19bf449d37d530cf86859496b1af616226c3a0b44d1907ed52f3bc84253f89bf"
+  }
+]
