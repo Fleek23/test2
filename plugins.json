@@ -2,21 +2,21 @@
   {
     "url": "https://raw.githubusercontent.com/Fleek23/test2/main/fleekaccountmanager.cs3",
     "status": 1,
-    "version": 4,
+    "version": 5,
     "apiVersion": 1,
     "name": "Fleek Account Manager",
     "internalName": "fleekaccountmanager",
     "authors": [
       "Fleek"
     ],
-    "description": "Fleek Account Manager v4 - Single sign-in (default Cloudflare Hub built in) with Keystore tokens, 2FA TOTP & Owner+Tester plugin sync",
+    "description": "Fleek Account Manager v5 - Single sign-in + on-device Owner OTP login for SonyLIV & JioHotstar",
     "repositoryUrl": "https://raw.githubusercontent.com/Fleek23/test2/main/repo.json",
     "tvTypes": [
       "Live"
     ],
     "language": "en",
-    "fileSize": 106335,
-    "fileHash": "sha256-30a5ad707835ab7b59184d075219ab5984c06687889ad982acdef0c209e52e86"
+    "fileSize": 135722,
+    "fileHash": "sha256-3c686b79db53c5bbff0500d75b981f87dc72e96e194ce9f8f8f823a5568460e2"
   },
   {
     "url": "https://raw.githubusercontent.com/Fleek23/test2/main/hubjiotv.cs3",
@@ -163,14 +163,14 @@
   {
     "url": "https://raw.githubusercontent.com/Fleek23/test2/main/hubsonyliv.cs3",
     "status": 1,
-    "version": 1,
+    "version": 2,
     "apiVersion": 1,
     "name": "SonyLIV (Hub)",
     "internalName": "hubsonyliv",
     "authors": [
       "Fleek"
     ],
-    "description": "SonyLIV (Hub-managed via Fleek Account Manager; no individual login)",
+    "description": "SonyLIV v2 (okhttp UA fix; Hub-managed via Fleek Account Manager)",
     "repositoryUrl": "https://raw.githubusercontent.com/Fleek23/test2/main/repo.json",
     "tvTypes": [
       "Live",
@@ -178,7 +178,7 @@
       "TvSeries"
     ],
     "language": "hi",
-    "fileSize": 82149,
-    "fileHash": "sha256-f0b5a562235484ab117cc3d6e7a019d616d8fcdfc46bc6d62a905e764ed8e5b6"
+    "fileSize": 82089,
+    "fileHash": "sha256-04efc70b9c5863e872fb1050daf3053ba08e2a74e920f77dfb111265314a6803"
   }
 ]
