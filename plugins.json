@@ -163,14 +163,14 @@
   {
     "url": "https://raw.githubusercontent.com/Fleek23/test2/main/hubsonyliv.cs3",
     "status": 1,
-    "version": 4,
+    "version": 5,
     "apiVersion": 1,
     "name": "SonyLIV (Hub)",
     "internalName": "hubsonyliv",
     "authors": [
       "Fleek"
     ],
-    "description": "SonyLIV v4 (fix Home SHOW/bundle playback + x-playback-session-id CDN header)",
+    "description": "SonyLIV v5 (fix episode pagination <=50, show sorting & x-playback-session-id)",
     "repositoryUrl": "https://raw.githubusercontent.com/Fleek23/test2/main/repo.json",
     "tvTypes": [
       "Live",
@@ -178,7 +178,7 @@
       "TvSeries"
     ],
     "language": "hi",
-    "fileSize": 82814,
-    "fileHash": "sha256-e010fab25770b1479e941ae6aaed6bcbcfea90043d73592757e023f16447f08e"
+    "fileSize": 85907,
+    "fileHash": "sha256-ccb09fcdb0791dba65d6f5014b5d5535cb774bd627f6e3a3aaf2d8ba03f5f6f5"
   }
 ]
