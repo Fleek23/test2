@@ -159,5 +159,26 @@
     "language": "en",
     "fileSize": 169030,
     "fileHash": "sha256-19bf449d37d530cf86859496b1af616226c3a0b44d1907ed52f3bc84253f89bf"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Fleek23/test2/main/hubsonyliv.cs3",
+    "status": 1,
+    "version": 1,
+    "apiVersion": 1,
+    "name": "SonyLIV (Hub)",
+    "internalName": "hubsonyliv",
+    "authors": [
+      "Fleek"
+    ],
+    "description": "SonyLIV (Hub-managed via Fleek Account Manager; no individual login)",
+    "repositoryUrl": "https://raw.githubusercontent.com/Fleek23/test2/main/repo.json",
+    "tvTypes": [
+      "Live",
+      "Movie",
+      "TvSeries"
+    ],
+    "language": "hi",
+    "fileSize": 82149,
+    "fileHash": "sha256-f0b5a562235484ab117cc3d6e7a019d616d8fcdfc46bc6d62a905e764ed8e5b6"
   }
 ]
